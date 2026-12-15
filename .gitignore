@@ -7,3 +7,5 @@
 !/materials.py
 !/mipmaps.py
 !/test_build.py
+!/package.py
+!/catalog/

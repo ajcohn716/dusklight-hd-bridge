@@ -1,4 +1,4 @@
-# HD Bridge for Dusklight 1.1.1
+# HD Bridge for Dusklight
 
 Build a local DDS texture pack from your own Twilight Princess HD dump
 and GameCube ISO. HD Bridge runs on Linux. The download contains the
@@ -9,7 +9,9 @@ A US HD and PAL GameCube test produced 5,607 replacements for 5,691 unique
 indexed textures, including all 118 item-icon entries. Some entries share
 a texture. These counts measure file coverage. Only a subset was visually
 checked in game. Expect some original textures and unchanged HUD artwork.
-The tool targets Dusklight 1.1.1 and has no tested 2.x bundle support.
+The loose pack was tested with Dusklight 1.1.1. The 2.x packaging path
+is experimental. Package structure and group selection have been tested
+locally. In-game testing of 2.x is pending.
 
 This unofficial community project was developed with AI assistance.
 Only distribute the source ZIP.
@@ -52,7 +54,28 @@ source means no replacement for that target. Several references can share
 one target. The audit without --converter only checks names and bindings.
 Consult coverage.csv from a full build for actual results.
 
-## Preview and remove
+## Dusklight 2.x
+
+If you downloaded HD Bridge from the mod catalog, keep the original
+.dusk installed for its setup panel. Extract a copy using unzip and
+open res/generator in a terminal before following the Build steps above.
+The generator needs Linux and the external dependencies listed above.
+The game does not read your dump or run Python.
+
+After conversion, choose groups in the HD Bridge panel and copy the
+packaging command. To package all groups, run this in the generator folder.
+
+```sh
+python3 package.py private/build private/HD-Local.dusk
+```
+
+Install the resulting HD-Local.dusk in Dusklight and enable HD Bridge ·
+Local Textures. Disable other packs covering the same textures. Keep this
+generated package private. To change groups, package to a fresh output
+path and replace the previous local pack. A shared texture can appear in
+more than one group. The item group includes Collection screen graphics.
+
+## Dusklight 1.1.1
 
 Close Dusklight. Back up and temporarily move other packs outside
 texture_replacements to avoid duplicate names. Copy the generated GZ2 folder

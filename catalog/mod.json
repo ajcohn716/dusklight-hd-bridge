@@ -1,0 +1,8 @@
+{
+  "id": "io.github.ajcohn716.hd_bridge",
+  "name": "HD Bridge",
+  "version": "0.2.0",
+  "author": "0x716",
+  "description": "Choose texture groups and build a private HD pack from your own GameCube and Wii U dumps. Includes a Linux Python generator. Requires external setup. No game assets or keys included. AI-assisted.",
+  "runtime": "dev.twilitrealm.luau@1.0"
+}
