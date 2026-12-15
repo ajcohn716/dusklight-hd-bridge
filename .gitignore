@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/build.py
+!/extract.py
+!/index_gc.py
+!/materials.py
+!/mipmaps.py
+!/test_build.py
